@@ -1,0 +1,205 @@
+/* admin_style.css - Common admin styles */
+
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Card Summary */
+.card-summary {
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.card-summary:hover {
+    transform: translateY(-5px);
+}
+
+.card-summary h5 {
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+.card-summary p {
+    font-size: 1.5rem;
+    margin: 0;
+    font-weight: bold;
+}
+
+/* Status Badges */
+.status-badge {
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.status-pending { background: #ffc107; color: #000; }
+.status-paid { background: #17a2b8; color: #fff; }
+.status-shipped { background: #6f42c1; color: #fff; }
+.status-completed { background: #28a745; color: #fff; }
+.status-cancelled { background: #dc3545; color: #fff; }
+
+/* Image Thumbnails */
+.thumb {
+    max-width: 120px;
+    max-height: 90px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #dee2e6;
+}
+
+/* Image Container */
+.image-container {
+    position: relative;
+    display: inline-block;
+    margin: 5px;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    padding: 2px;
+    background: white;
+}
+
+.image-container img {
+    display: block;
+    width: 120px;
+    height: 90px;
+    object-fit: cover;
+}
+
+.delete-btn {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.main-badge {
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    background: #28a745;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.set-main-btn {
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(23, 162, 184, 0.95);
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 3px 8px;
+    font-size: 10px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.set-main-btn:hover {
+    background: #138496;
+}
+
+.delete-btn:hover {
+    background: #c82333;
+}
+
+.image-container.main-image {
+    border-color: #28a745;
+    border-width: 3px;
+}
+
+/* Button Groups */
+.btn-group-custom {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn-group-custom .btn {
+    padding: 6px 15px;
+    font-size: 14px;
+    min-width: 80px;
+}
+
+/* Animations */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.alert-success {
+    border-left: 4px solid #28a745;
+    animation: slideIn 0.3s ease-out;
+}
+
+.alert-danger {
+    border-left: 4px solid #dc3545;
+    animation: slideIn 0.3s ease-out;
+}
+
+/* Form Styles */
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0,123,255,.25);
+}
+
+/* Status badges for products */
+.badge-in_stock { background-color: #28a745; }
+.badge-out_of_stock { background-color: #dc3545; }
+.badge-preorder { background-color: #ffc107; color: #000; }
+
+/* Table Hover */
+.table-hover tbody tr:hover {
+    background-color: rgba(0,0,0,0.02);
+}
+
+/* Navbar Custom */
+.navbar-dark.bg-dark {
+    background-color: #343a40 !important;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .card-summary {
+        margin-bottom: 15px;
+    }
+    
+    .btn-group-custom {
+        flex-direction: column;
+    }
+    
+    .btn-group-custom .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
